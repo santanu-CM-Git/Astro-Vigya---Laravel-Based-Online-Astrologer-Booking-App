@@ -1,0 +1,30 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        // pivot table store_orders and store_billings
+        Schema::create('store_order_billings', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('store_billing_id')->constrained('store_billings')->onDelete('cascade');
+            $table->foreignId('store_order_id')->constrained('store_orders')->onDelete('cascade');
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        //
+    }
+};

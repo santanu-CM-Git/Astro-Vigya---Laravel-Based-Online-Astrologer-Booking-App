@@ -1,0 +1,3936 @@
+{
+	"info": {
+		"_postman_id": "cfa144a4-2a99-4b51-b4c4-608a17dc5607",
+		"name": "ASTRO - VIGYA (API)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "34153948",
+		"_collection_link": "https://avar-coders-248226.postman.co/workspace/My-Workspace~b23c6def-7db6-464c-87db-4d347432fce0/collection/34153948-cfa144a4-2a99-4b51-b4c4-608a17dc5607?action=share&source=collection_link&creator=34153948"
+	},
+	"item": [
+		{
+			"name": "LOGIN OR REGISTRATION",
+			"item": [
+				{
+					"name": "Otp Sending Api",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "hi",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "mobile",
+									"value": "9123096629",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "user@gmail.com",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "password",
+									"value": "123456",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/login-otp",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"login-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Astrologer - Login",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "hi",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "email",
+									"value": "subhabrata-01@codermind.com",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "password",
+									"value": "12345678",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "firebase_token",
+									"value": "cPhkNzHrTYmuZhCESwwUQQ:APA91bGXa-Lzo2F0Lr9SnU3xgxf49ohHrY0nHlROc68V84rOwtENFSlZckDdcYOZKX_j6BM90IZM9ViQlkTalV6hphZm77NH4okdH5JNrqq6FiQCQ3IT-xhldO5G9LPMo8-QovjzoykZ",
+									"type": "text"
+								},
+								{
+									"key": "mobile",
+									"value": "9123096629",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/astrologer-login",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"astrologer-login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "User - Login",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "hi",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "mobile",
+									"value": "9999999999",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "subhabrata.codersmind@gmail.com",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "password",
+									"value": "12345678",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "firebase_token",
+									"value": "eTNOK9wMR1ClhwfeM9vkOa:APA91bEMXhZS8UTUmoo2y424yudMddnWsG5929eWBPsuFB9kJJAxD9vTZ8aQf1irR2rvFTg5cZw5T1bbt6a2_LTWa3dD1u7IaKGXE0whqBMmAkljKs6eu0w",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user-login",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user-login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ASTROLOGER",
+			"item": [
+				{
+					"name": "Registration",
+					"item": [
+						{
+							"name": "registration-first",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "hi",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "full_name",
+											"value": "Subhabrata Chandra",
+											"type": "text"
+										},
+										{
+											"key": "display_name",
+											"value": "paul",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "subhabrata.paul@codermind.com",
+											"type": "text"
+										},
+										{
+											"key": "mobile",
+											"value": "9123096629",
+											"type": "text"
+										},
+										{
+											"key": "dob",
+											"value": "1991-01-01",
+											"type": "text"
+										},
+										{
+											"key": "gender",
+											"value": "male",
+											"type": "text"
+										},
+										{
+											"key": "profile_pic",
+											"type": "file",
+											"src": "/C:/Users/Subrata/Pictures/mustache-man-icon-png_269197.jpg"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/registration-first",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"registration-first"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "registration-second",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "year_of_experience",
+											"value": "3",
+											"type": "text"
+										},
+										{
+											"key": "specializations",
+											"value": "2,1",
+											"type": "text"
+										},
+										{
+											"key": "languages",
+											"value": "1,2",
+											"type": "text"
+										},
+										{
+											"key": "short_bio",
+											"value": "I am a good Astrologer",
+											"type": "text"
+										},
+										{
+											"key": "certificate[0][certification_name]",
+											"value": "Kal vairav",
+											"type": "text"
+										},
+										{
+											"key": "certificate[0][certification_pic]",
+											"type": "file",
+											"src": "/C:/Users/Subrata/Pictures/pngtree-man-waiting-for-someone-to-watch-the-time-original-hand-drawn-png-image_2618874.jpg"
+										},
+										{
+											"key": "certificate[0][certification_name]",
+											"value": "Jotis Bidya",
+											"type": "text"
+										},
+										{
+											"key": "certificate[0][certification_pic]",
+											"type": "file",
+											"src": "/C:/Users/Subrata/Pictures/pngtree-retro-gentleman-avatar-portrait-profile-picture-icon-beard-man-guy-vector-png-image_27826112.png"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/registration-second",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"registration-second"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "registration-third",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "goverment_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "goverment_id_proof_pic",
+											"type": "file",
+											"src": "/C:/Users/Subrata/Pictures/pngtree-male-scientist-icon-in-trendy-style-isolated-background-png-image_4849799.jpg"
+										},
+										{
+											"key": "address_proof_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "address_proof_pic",
+											"type": "file",
+											"src": "/C:/Users/Subrata/Pictures/pngtree-wolf-logo-png-image_2306634.jpg"
+										},
+										{
+											"key": "facebook_link",
+											"value": "https://www.facebook.com/",
+											"type": "text"
+										},
+										{
+											"key": "instragram_link",
+											"value": "https://www.instagram.com/",
+											"type": "text"
+										},
+										{
+											"key": "linkedin_link",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "youtube_link",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "session_for_free",
+											"value": "1",
+											"type": "text",
+											"disabled": true
+										},
+										{
+											"key": "plateform_fees",
+											"value": "1",
+											"type": "text",
+											"disabled": true
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/registration-third",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"registration-third"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "add-astrologer-bank-details",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "full_name",
+											"value": "Subhabrata Paul",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "bank_name",
+											"value": "HDFC",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "account_number",
+											"value": "0123654789",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "ifsc_code",
+											"value": "IFSC-142536",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "passbook_pic",
+											"description": "nullable",
+											"type": "file",
+											"src": "/C:/Users/Subrata/Pictures/mustache-man-icon-png_269197.jpg",
+											"disabled": true
+										},
+										{
+											"key": "upi_id",
+											"value": "sucess@upi",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/add-astrologer-bank-details",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"add-astrologer-bank-details"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "astrologer-service",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"rate_price\" : \"5\",\r\n    // \"plateform_fees\":\"1\"\r\n    \"remedies\": [\r\n        {\r\n            \"puja_id\":1,\r\n            \"consultation_cost\":1000\r\n        }\r\n    ]\r\n\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/astrologer-service",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"astrologer-service"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "profile",
+					"item": [
+						{
+							"name": "profile",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "hi",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/profile",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"profile"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "astrologers-offline-online",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "online_offline",
+											"value": "1",
+											"description": "Required",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/astrologers-offline-online",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"astrologers-offline-online"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "update-call-chat-availability",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "call_consultancy",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "chat_consultancy",
+											"value": "1",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/update-call-chat-availability",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"update-call-chat-availability"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "astrologer-earnning",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "sdate",
+											"value": "2024-11-01",
+											"type": "text"
+										},
+										{
+											"key": "edate",
+											"value": "2024-11-30",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/astrologer-earnning",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"astrologer-earnning"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "astrologer_reporting",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "sdate",
+											"value": "2025-01-01 00:00:01",
+											"type": "text"
+										},
+										{
+											"key": "edate",
+											"value": "2025-01-31 23:59:59",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/astrologer-reporting-counter",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"astrologer-reporting-counter"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "miscellaneous",
+					"item": [
+						{
+							"name": "year-of-exprience",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/year-of-exprience",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"year-of-exprience"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "language",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/language",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"language"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "specialization",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/specialization",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"specialization"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "government-proof",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/government-proof",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"government-proof"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "address-proof",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/address-proof",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"address-proof"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Withdrawal",
+					"item": [
+						{
+							"name": "astrologer-withdraw-request",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "withdrawal_amount",
+											"value": "2",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/astrologer-withdraw-request",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"astrologer-withdraw-request"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "astrologer-withdraw-list",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/astrologer-withdrawl-list",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"astrologer-withdrawl-list"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Puja",
+					"item": [
+						{
+							"name": "get-puja Name",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/get-puja-name",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"get-puja-name"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "get-puja-details",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/get-puja-details?id=1",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"get-puja-details"
+									],
+									"query": [
+										{
+											"key": "id",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "availabilities",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "s_date",
+											"value": "2025-01-01",
+											"type": "text"
+										},
+										{
+											"key": "e_date",
+											"value": "2025-01-30",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/availabilities",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"availabilities"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "set-availabilities",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "puja_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "puja_date_id",
+											"value": "3",
+											"type": "text"
+										},
+										{
+											"key": "date",
+											"value": "2025-01-09",
+											"type": "text"
+										},
+										{
+											"key": "st",
+											"value": "10:00:00",
+											"type": "text"
+										},
+										{
+											"key": "et",
+											"value": "13:00:00",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/set-availabilities",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"set-availabilities"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "delete-availabilities",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "puja_availability_id",
+											"value": "6",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/delete-availabilities",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"delete-availabilities"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "history",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/puja-booked-history",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"puja-booked-history"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "booked-history-upcomming",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/puja-booked-history-upcomming",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"puja-booked-history-upcomming"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "booked-history-previous",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{astrologer}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/astrologer/puja-booked-history-previous",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"astrologer",
+										"puja-booked-history-previous"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "session-history",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{astrologer}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{localUrl}}/api/astrologer/session-history",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"astrologer",
+								"session-history"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "USER",
+			"item": [
+				{
+					"name": "Recharge",
+					"item": [
+						{
+							"name": "package-price-list",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/user/package-price-list",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"package-price-list"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "my-wallet-recharge",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "package_price_id",
+											"value": "",
+											"description": "get and post",
+											"type": "text",
+											"disabled": true
+										},
+										{
+											"key": "customer_amount",
+											"value": "100",
+											"description": "// if ( package_id != empty ) {  customer_amount => 'not requered' } else { customer_amount  => ' requered'  '}",
+											"type": "text"
+										},
+										{
+											"key": "order_id",
+											"value": "ORDER-123ASD67",
+											"type": "text"
+										},
+										{
+											"key": "transaction_id",
+											"value": "TRANS-UI8746OD66",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/my-wallet-recharge",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"my-wallet-recharge"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "profile",
+					"item": [
+						{
+							"name": "personal-information",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "email",
+											"value": "subhabrata.paul@gmail.com",
+											"description": "get , post",
+											"type": "text"
+										},
+										{
+											"key": "mobile",
+											"value": "9123096628",
+											"type": "text"
+										},
+										{
+											"key": "full_name",
+											"value": "Subhabrata Paul",
+											"type": "text"
+										},
+										{
+											"key": "gender",
+											"value": "male",
+											"type": "text"
+										},
+										{
+											"key": "dob",
+											"value": "1994-02-24",
+											"type": "text"
+										},
+										{
+											"key": "dot",
+											"value": "15:20",
+											"type": "text"
+										},
+										{
+											"key": "pob",
+											"value": "Kolkata",
+											"type": "text"
+										},
+										{
+											"key": "profile_pic",
+											"type": "file",
+											"src": []
+										},
+										{
+											"key": "merital_status",
+											"value": "Married",
+											"description": "['Married','Single','Divorced','Widowed']",
+											"type": "text"
+										},
+										{
+											"key": "occupation",
+											"value": "Business",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/personal-information",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"personal-information"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "profile-pic-update",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "profile_pic",
+											"type": "file",
+											"src": "/C:/Users/Subrata/Pictures/pngtree-hipster-man-icon-in-flat-style-on-a-red-background-png-image_8071400.png"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/profile-pic-update",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"profile-pic-update"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "wallet-transactions",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/user/wallet-transactions",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"wallet-transactions"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Astrologers",
+					"item": [
+						{
+							"name": "top-astrologers-list(Fetch & Viewall)",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "viewall",
+											"value": "viewall",
+											"type": "text"
+										},
+										{
+											"key": "skip",
+											"value": "1",
+											"type": "text",
+											"disabled": true
+										},
+										{
+											"key": "take",
+											"value": "10",
+											"type": "text",
+											"disabled": true
+										},
+										{
+											"key": "Accept-Language",
+											"value": "hi",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/top-astrologers-list",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"top-astrologers-list"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "search-top-astrologers",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "search",
+											"value": "Hindi",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/search-top-astrologers",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"search-top-astrologers"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "new-astrologers-list",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "viewall",
+											"value": "viewall",
+											"type": "text"
+										},
+										{
+											"key": "skip",
+											"value": "0",
+											"type": "text"
+										},
+										{
+											"key": "take",
+											"value": "3",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/new-astrologers-list",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"new-astrologers-list"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "search-new-astrologers",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "search",
+											"value": "hindi",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/search-new-astrologers",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"search-new-astrologers"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "astrologers-details",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/astrologers-details/1",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"astrologers-details",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Puja",
+					"item": [
+						{
+							"name": "Puja",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/user/puja",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"puja"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "puja-paginate",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/user/puja?page=1",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"puja"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "puja-dates-filter",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "puja_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "start_date",
+											"value": "2025-01-01",
+											"type": "text"
+										},
+										{
+											"key": "end_date",
+											"value": "2025-01-20",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/puja-dates",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"puja-dates"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "puja-astroger",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "puja_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "date",
+											"value": "2025-01-07",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/puja-astrologer",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"puja-astrologer"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "puja-booking",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "astrologer_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "puja_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "puja_date_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "puja_available_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "amount",
+											"value": "3600",
+											"type": "text"
+										},
+										{
+											"key": "gst",
+											"value": "200",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/puja-booking",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"puja-booking"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "puja-booking-history",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/user/puja-booking-history",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"puja-booking-history"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "store",
+					"item": [
+						{
+							"name": "category",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/user/category",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"category"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "category-products",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "category_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "price_order",
+											"value": "desc",
+											"type": "text"
+										},
+										{
+											"key": "s_price",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "e_price",
+											"value": "",
+											"type": "text"
+										},
+										{
+											"key": "search",
+											"value": "",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/category-product",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"category-product"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "product-details",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "store_product_id",
+											"value": "1",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/product-details",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"product-details"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "add-to-cart",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "store_products_id",
+											"value": "2",
+											"description": "//get function",
+											"type": "text"
+										},
+										{
+											"key": "store_product_variations_id",
+											"value": "4",
+											"type": "text"
+										},
+										{
+											"key": "price",
+											"value": "4000",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/add-to-cart",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"add-to-cart"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "delete-cart-item",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "cart_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "qty",
+											"value": "",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/delete-cart-item",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"delete-cart-item"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "qty-update",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "cart_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "qty",
+											"value": "20",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/qty-update",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"qty-update"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "states",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/user/states",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"states"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "address",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{localUrl}}/api/user/address",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"address"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "save-address",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "title",
+											"value": "Home",
+											"type": "text"
+										},
+										{
+											"key": "name",
+											"value": "Subha",
+											"type": "text"
+										},
+										{
+											"key": "mobile_no",
+											"value": "9123096629",
+											"type": "text"
+										},
+										{
+											"key": "pincode",
+											"value": "700025",
+											"type": "text"
+										},
+										{
+											"key": "city",
+											"value": "Kolkata",
+											"type": "text"
+										},
+										{
+											"key": "state",
+											"value": "West Bengal",
+											"type": "text"
+										},
+										{
+											"key": "flat_no",
+											"value": "14",
+											"type": "text"
+										},
+										{
+											"key": "area",
+											"value": "BC Roy Road",
+											"type": "text"
+										},
+										{
+											"key": "landmark",
+											"value": "Kolkata",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/save-address",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"save-address"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "wishlist",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "store_products_id",
+											"value": "1",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/wishlist",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"wishlist"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "wishlist-delete",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "wishlist_id",
+											"value": "1",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/wishlist-delete",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"wishlist-delete"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "order place",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "gst",
+											"value": "96",
+											"type": "text"
+										},
+										{
+											"key": "coupon",
+											"value": "",
+											"description": "nullable",
+											"type": "text"
+										},
+										{
+											"key": "coupon_discount",
+											"value": "",
+											"description": "nullable",
+											"type": "text"
+										},
+										{
+											"key": "shipping_address_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "shipping_cost",
+											"value": "10",
+											"description": "nullable",
+											"type": "text"
+										},
+										{
+											"key": "payment_method",
+											"value": "cod",
+											"description": "nullable|'cod', 'emi', 'upi', 'cc', 'dc', 'nb'",
+											"type": "text"
+										},
+										{
+											"key": "payment_gateway",
+											"value": "",
+											"description": "nullable",
+											"type": "text"
+										},
+										{
+											"key": "payment_gateway_order_id",
+											"value": "",
+											"description": "nullable",
+											"type": "text"
+										},
+										{
+											"key": "transaction_id",
+											"value": "",
+											"description": "nullable",
+											"type": "text"
+										},
+										{
+											"key": "payment_status",
+											"value": "pending",
+											"description": "'pending', 'paid'",
+											"type": "text"
+										},
+										{
+											"key": "shipping_track_link",
+											"value": "",
+											"description": "nullable",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/order-place",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"order-place"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "my-order",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/my-order",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"my-order"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "product-review",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{user}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept-Language",
+										"value": "",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "store_product_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "star",
+											"value": "3",
+											"type": "text"
+										},
+										{
+											"key": "comment",
+											"value": "Good Product! Go And Buy",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{localUrl}}/api/user/product-review?store_product_id=1",
+									"host": [
+										"{{localUrl}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"product-review"
+									],
+									"query": [
+										{
+											"key": "store_product_id",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "customer-feedbacks",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "astrologer_id",
+									"value": "1",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user/customer-reviews",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"customer-reviews"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "session-history",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{localUrl}}/api/user/session-history",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"session-history"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "lead-generate-to-astrologer",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "astrologer_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "call",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "chat",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user/lead-generate-to-astrologer",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"lead-generate-to-astrologer"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add-customer-feedback-form",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "astrologer_id",
+									"value": "1",
+									"description": "required",
+									"type": "text"
+								},
+								{
+									"key": "customer_feedback_id",
+									"value": "1",
+									"description": "nullable",
+									"type": "text"
+								},
+								{
+									"key": "feedback",
+									"value": "Very Good",
+									"description": "nullable",
+									"type": "text"
+								},
+								{
+									"key": "rating",
+									"value": "3",
+									"description": "nullable",
+									"type": "text"
+								},
+								{
+									"key": "specification",
+									"value": "",
+									"description": "call , chat, puja",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user/add-customer-feedback-form",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"add-customer-feedback-form"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "order-id-generated",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "amount",
+									"value": "500",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user/order-id-generated",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"order-id-generated"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "wallet-recharge-order-id-generated",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "package_price_id",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "customer_amount",
+									"value": "600",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user/wallet-recharge-order-id-generated",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"wallet-recharge-order-id-generated"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "SESSION",
+			"item": [
+				{
+					"name": "share-birth-details",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"astrologer_id\": 1, \"date_of_birth\": \"2003-05-12\", \"full_name\": \"Subham user\", \"gender\": \"Male\", \"martial_status\": \"Married\", \"occupation\": \"\", \"place_of_birth\": \"kolka\", \"reason\": \"\", \"time_of_birth\": \"18:21\",\"consult_id\":\"hhh\"}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user/share-birth-details",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"share-birth-details"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Save New Session",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "astrologer_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "chat",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "call",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "share_birthdetails_id",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user/save-session",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"save-session"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "astrologer-accept",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{astrologer}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "en",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "session_id",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/astrologer/astrologer-accept-session",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"astrologer",
+								"astrologer-accept-session"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Session End Date & Time Update",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{astrologer}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": []
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/session-end-user",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"session-end-user"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "astrologer-cancel-session",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{astrologer}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "session_id",
+									"value": "6",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/astrologer/astrologer-cancel-session",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"astrologer",
+								"astrologer-cancel-session"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "user-feedback-string",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user/feedback-string",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"feedback-string"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "user-add-customer-feedback-form",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "astrologer_id",
+									"value": "3",
+									"type": "text"
+								},
+								{
+									"key": "customer_feedback_id",
+									"value": "2",
+									"description": "//string",
+									"type": "text"
+								},
+								{
+									"key": "feedback",
+									"value": "the session is helpfull for me. thanks",
+									"type": "text"
+								},
+								{
+									"key": "rating",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "session_id",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/user/add-customer-feedback-form",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"add-customer-feedback-form"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "astro-feedback-form",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{astrologer}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept-Language",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "user_id",
+									"value": "2",
+									"type": "text"
+								},
+								{
+									"key": "session_id",
+									"value": "2",
+									"type": "text"
+								},
+								{
+									"key": "feedback",
+									"value": "nice meeting",
+									"type": "text"
+								},
+								{
+									"key": "rating",
+									"value": "3",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/astrologer/submit-feedback-form",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"astrologer",
+								"submit-feedback-form"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ShipRocket",
+			"item": [
+				{
+					"name": "Authentication",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"subhabrata@codersmind.com\",\r\n    \"password\": \"4ACvyfxQqX@zaie\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/shiprocket-auth",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"shiprocket-auth"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "shpping-charge",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"address_id\" : 1,\r\n    \"weight\" : \"0.5\",\r\n    \"cod\" : 0\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/shiprocket-shipping-charge-estimate",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"shiprocket-shipping-charge-estimate"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "track-status",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "shipping_id",
+									"value": "1735800117-47",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{localUrl}}/api/shiprocket-track-status",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"shiprocket-track-status"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Course",
+			"item": [
+				{
+					"name": "Course",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{user}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{localUrl}}/api/user/course",
+							"host": [
+								"{{localUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"course"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "push-noti-test",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept-Language",
+						"value": "",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "{{localUrl}}/api/push-noti-test",
+					"host": [
+						"{{localUrl}}"
+					],
+					"path": [
+						"api",
+						"push-noti-test"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "localUrl",
+			"value": "http://127.0.0.1:8000",
+			"type": "string"
+		},
+		{
+			"key": "astrologer",
+			"value": "1|cIG1uVY0tsM9X6Qgm6rKpHB0z7MIUqxef8GcQD4mea1a7865",
+			"type": "string"
+		},
+		{
+			"key": "user",
+			"value": "2|UQEzZA3rUjd5f791Ux4QoD6wbIPNm4fpUJiWuwZSadc97cbb",
+			"type": "string"
+		},
+		{
+			"key": "localUrl",
+			"value": "http://162.215.253.89/astrovigya",
+			"type": "string",
+			"disabled": true
+		},
+		{
+			"key": "astrologer",
+			"value": "6|pmDiImv1fJrAPmel9I5nSKfnxcZHi6bmCOnl51iqb80df058",
+			"type": "string",
+			"disabled": true
+		},
+		{
+			"key": "user",
+			"value": "5|JSHRRt88nOwkOIMjmEJT9aKfuBv1kfFi6EzSHr9U7a93756f",
+			"type": "string",
+			"disabled": true
+		}
+	]
+}

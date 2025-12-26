@@ -1,0 +1,103 @@
+<?php
+    return [
+        'otp_sent' => 'OTP sent successfully',
+        'invalid_credential' => 'Invalid credentials',
+        'block' => 'Please contact to Astrovigya for account activation',
+        'reject' => 'Rejected By Admin',
+        'hold' => 'Hold By Admin',
+        'login_successfully' => 'Logging Successfully',
+        'registration_successfully' => 'Registration Successfully',
+        'password_mistmatch' => 'Password Mistmatch',
+
+        'no_data_found'=> 'No data found',
+        'data' => 'Data',
+        'something_went_wrong' => 'Something Went Wrong',
+
+        'yop_list' => 'Year of exprience',
+        'specialization_list' => 'Specialization',
+        'languages_list' => 'Languages List',
+        'profile_success'=>'Your Profile en',
+        'government_proof' => 'Government Proof',
+        'address_proof' => 'Address Proof',
+
+        'astrologer_profile' => 'Astrologer Profile',
+        'astrologer_profile_update' => 'Astrologer Profile Updated Successfully',
+        'astrologer_not_valid' => 'Not a valid astrologer request',
+        'astrologer_not_approved' => 'You are not approved by admin',
+        'astrologer_status_update' => 'Astrologer status updated successfully',
+        'astrologer_service_update' => 'Service updated successfully',
+        'astrologer_not_found' => 'Astrologer not found',
+        'astrologer_service' => 'Astrologer service',
+        'astrologer_bank_details' => 'Astrologer Bank Account Details',
+        'astrologer_bank_update' => 'Bank details updated successfully',
+        'astrologer_availability_update' => 'Astrologer availability updated successfully',
+        'astrology_list' => 'Astrology list',
+        'astrology_details' => 'Astrology details',
+        'available_amount' => 'Available Amount',
+        'insaficient_bal' => 'Insufficient balance',
+        'withdrawal_request' => 'Withdrawal request submitted successfully',
+
+        'session_data' => 'session data',
+        'session_not_ready' => 'Astrologer is not ready for session',
+        'session_new' => 'New session add sucessfully',
+        'session_started' => 'Session started',
+        'user_not_active' => 'User not active',
+        'cancel_request' => 'Cancel the call request',
+        'cannot_join_call' => 'Can not join the call',
+        'session_end' => 'Session ended',
+        'not_active' => 'User & astrologer both not active',
+        'invalid_session' => 'Invalid Session',
+
+        'feedback_added_successfully' => 'Feedback added successfully',
+
+        'puja_list' => 'Puja List',
+        'availability_set_successfully' => 'Availability Set Successfully',
+        'availability_deleted' =>'Availability Deleted Successfully',
+        'availability_not_found' => 'Availability Not Found or Unauthorized',
+        'available_astrologer_data' => 'available astrolger data',
+        'puja_booking' => 'Puja Booking Successfully',
+        'upcomming_booking' => 'Upcoming bookings retrieved successfully',
+        'previous_booking' => 'Previous bookings retrieved successfully',
+
+        'user_information' => 'User profile information',
+        'user_profile_update' => 'User profile update successfully',
+        'request_error' => 'Request Method Error!',
+        'profile_update' => 'Profile Updated Successfully',
+        'invalid_user' => 'You are not a user',
+        'top_asstrologer' => 'Top astrologers list',
+        'astrologer_details' => 'Filtered top astrologers details',
+
+        'customer_review' => 'Customer Reviews',
+        'package_list' =>'Package price list',
+
+        'wallet_available_price' => 'My wallet available price',
+        'recharge_more' => 'Recharge more than 100 rupess',
+        'recharge_added' => 'Recharge added successfully',
+        'birth_details_shared' => 'Birth details shared successfully',
+        'bithdetailsnotshared' => 'Birth details not shared',
+
+        'category_data' => 'Category Data',
+        'product' => 'Products',
+        'cart'=>'Cart',
+        'cart_successfully' => 'Cart Added Successfully',
+        'cart_delete' => 'Cart Deleted Successfully',
+        'qty_update' => 'Quentity Updated Successfully',
+        'address_saved' => 'Address saved successfully.',
+        'address_failed' => 'Failed to save the address.',
+
+        'wishlist' => 'Wishlist Data',
+        'wishlist_delete' => 'Deleted to Wishlist',
+        'wishlist_added' => 'Added to Wishlist',
+
+        'cart_empty' => 'Cart is Empty',
+        'order_placed' => 'Order placed successfully',
+        'order_list' => 'Order List',
+        'all_review' => 'All Reviews',
+        'product_review' => 'Product Review Added',
+
+        'orderid_generate' => 'Order-id generated',
+        'state' => 'States',
+        'shipping_error' => 'An error occurred while estimating shipping charges.'
+        
+    ];
+?>
