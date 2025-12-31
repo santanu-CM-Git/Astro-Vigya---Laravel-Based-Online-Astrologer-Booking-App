@@ -1,70 +1,373 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Astro Vigya
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Astro Vigya is a comprehensive astrology platform built with Laravel, providing online consultation services, puja bookings, and an e-commerce store for astrology-related products.
 
-## About Laravel
+## Overview
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+This application enables users to connect with astrologers for consultations, book online puja services, and purchase products from an integrated store. The platform includes features for astrologer management, user management, payment processing, and real-time communication.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Features
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### User Features
+- User registration and authentication
+- Astrologer discovery and selection
+- Online consultation booking (chat, call, video)
+- Online puja booking
+- E-commerce store for astrology products
+- Wallet system for payments
+- Transaction history
+- Feedback and rating system
+- Multi-language support (English, Hindi)
 
-## Learning Laravel
+### Astrologer Features
+- Astrologer registration and profile management
+- Specialization management
+- Session management
+- Availability status updates
+- Earnings and withdrawal management
+- Document verification system
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### Admin Features
+- Dashboard with analytics
+- User management
+- Astrologer management and verification
+- Order management
+- Store product management
+- Puja service management
+- Transaction monitoring
+- Platform fee configuration
+- Settings management
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## Technology Stack
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### Backend
+- PHP 8.2+
+- Laravel 11.9
+- Laravel Sanctum (API Authentication)
+- MySQL Database
 
-## Laravel Sponsors
+### Frontend
+- Blade Templates
+- JavaScript
+- Chart.js for analytics
+- Vite for asset bundling
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### Third-Party Integrations
+- Razorpay (Payment Gateway)
+- Google Meet (Video Conferencing)
+- Agora (Real-time Communication)
+- Firebase (Push Notifications)
+- Google Calendar (Scheduling)
+- Google Translate API (Translation Services)
+- Pusher (Real-time Broadcasting)
 
-### Premium Partners
+### Additional Libraries
+- PHPSpreadsheet (Excel operations)
+- Guzzle HTTP Client
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+## Requirements
 
-## Contributing
+- PHP >= 8.2
+- Composer
+- Node.js and NPM
+- MySQL 5.7+ or MariaDB 10.3+
+- Web Server (Apache/Nginx)
+- SSL Certificate (for production)
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Installation
 
-## Code of Conduct
+### 1. Clone the Repository
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```
+git clone <repository-url>
+cd "9 - aws"
+```
 
-## Security Vulnerabilities
+### 2. Install PHP Dependencies
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```
+composer install
+```
+
+### 3. Install Node Dependencies
+
+```
+npm install
+```
+
+### 4. Environment Configuration
+
+Copy the `.env.example` file to `.env`:
+
+```
+cp .env.example .env
+```
+
+Generate application key:
+
+```
+php artisan key:generate
+```
+
+Configure your `.env` file with the following:
+
+- Database credentials
+- Mail configuration
+- Razorpay keys
+- Google API credentials
+- Firebase configuration
+- Agora credentials
+- Pusher credentials
+- Application URL
+
+### 5. Database Setup
+
+Run migrations:
+
+```
+php artisan migrate
+```
+
+Seed the database (optional):
+
+```
+php artisan db:seed
+```
+
+### 6. Storage Link
+
+Create symbolic link for storage:
+
+```
+php artisan storage:link
+```
+
+### 7. Build Assets
+
+For development:
+
+```
+npm run dev
+```
+
+For production:
+
+```
+npm run build
+```
+
+### 8. Start Development Server
+
+```
+php artisan serve
+```
+
+## Project Structure
+
+```
+app/
+├── Agora/              # Agora video call integration
+├── Console/            # Artisan commands
+├── Events/             # Event classes
+├── Exceptions/         # Exception handlers
+├── Http/
+│   ├── Controllers/    # Application controllers
+│   ├── Middleware/     # Custom middleware
+│   └── Sql/            # SQL queries
+├── Jobs/               # Queue jobs
+├── Listeners/          # Event listeners
+├── Mail/               # Email templates
+├── Models/             # Eloquent models
+│   ├── Admin/
+│   ├── API/
+│   ├── Astrologer/
+│   ├── User/
+│   ├── Store/
+│   └── Wallet/
+└── Providers/          # Service providers
+
+config/                 # Configuration files
+database/
+├── migrations/         # Database migrations
+├── seeders/           # Database seeders
+└── Sql/               # SQL scripts
+
+public/                 # Public assets
+resources/
+├── views/              # Blade templates
+├── js/                 # JavaScript files
+└── css/                # Stylesheets
+
+routes/
+├── api.php            # API routes
+├── web.php            # Web routes
+└── admin.php          # Admin routes
+```
+
+## API Documentation
+
+Postman collection is available at:
+- `ASTRO - VIGYA (API).postman_collection.json`
+
+Import this collection into Postman to explore the API endpoints.
+
+## Key Models
+
+### User Models
+- User: Main user model
+- Models/User/: User-related models
+
+### Astrologer Models
+- Models/Astrologer/: Astrologer profile and related models
+
+### Store Models
+- Models/Store/: E-commerce product and order models
+
+### Wallet Models
+- Models/Wallet/: Wallet, transaction, and recharge models
+
+## Database Migrations
+
+Run migrations to set up the database schema:
+
+```
+php artisan migrate
+```
+
+To rollback migrations:
+
+```
+php artisan migrate:rollback
+```
+
+## Seeding
+
+Seed initial data:
+
+```
+php artisan db:seed
+```
+
+Or seed specific seeders:
+
+```
+php artisan db:seed --class=AdminLoginSeeder
+php artisan db:seed --class=SettingSeeder
+php artisan db:seed --class=StateSeeder
+```
+
+## Queue Jobs
+
+The application uses Laravel queues for background processing. Configure your queue driver in `.env`:
+
+```
+QUEUE_CONNECTION=database
+```
+
+Process queues:
+
+```
+php artisan queue:work
+```
+
+## Broadcasting
+
+Real-time features use Laravel Broadcasting with Pusher. Configure in `.env`:
+
+```
+BROADCAST_DRIVER=pusher
+```
+
+## Testing
+
+Run tests:
+
+```
+php artisan test
+```
+
+Or use PHPUnit:
+
+```
+vendor/bin/phpunit
+```
+
+## Code Style
+
+The project uses Laravel Pint for code formatting:
+
+```
+./vendor/bin/pint
+```
+
+## Security
+
+- Use HTTPS in production
+- Keep dependencies updated
+- Regularly review and update API keys
+- Implement rate limiting for API endpoints
+- Validate and sanitize all user inputs
+- Use prepared statements for database queries
+
+## Deployment
+
+### Production Checklist
+
+1. Set `APP_ENV=production` in `.env`
+2. Set `APP_DEBUG=false` in `.env`
+3. Optimize application:
+
+```
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
+php artisan optimize
+```
+
+4. Build production assets:
+
+```
+npm run build
+```
+
+5. Set proper file permissions
+6. Configure web server (Apache/Nginx)
+7. Set up SSL certificate
+8. Configure queue workers
+9. Set up scheduled tasks (cron jobs)
+
+### Scheduled Tasks
+
+Add to crontab:
+
+```
+* * * * * cd /path-to-project && php artisan schedule:run >> /dev/null 2>&1
+```
+
+## Environment Variables
+
+Key environment variables to configure:
+
+- `APP_NAME`: Application name
+- `APP_ENV`: Environment (local, production)
+- `APP_KEY`: Application encryption key
+- `DB_*`: Database configuration
+- `MAIL_*`: Mail configuration
+- `RAZORPAY_*`: Razorpay payment gateway keys
+- `GOOGLE_*`: Google API credentials
+- `FIREBASE_*`: Firebase configuration
+- `AGORA_*`: Agora credentials
+- `PUSHER_*`: Pusher configuration
+
+## Support
+
+For issues, questions, or contributions, please refer to the project repository or contact the development team.
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+This project is licensed under the MIT License.
 
+## Changelog
 
-## Astrologer details Data Get
---- Models\Api\AstrologerView::astrologerDetails 
+See `CHANGELOG.md` for version history and updates.
+
